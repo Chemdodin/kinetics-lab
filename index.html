@@ -1,27 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f2eb"><title>Kinetics Collision Studio Advanced</title><style>
-*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f5f2eb;color:#173746;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.5}#kinetics-v2{max-width:1180px;margin:auto;padding:20px}h1{font-size:clamp(29px,4vw,42px);line-height:1.12;letter-spacing:-1px;margin:7px 0 12px}h2{font-size:20px;line-height:1.3;margin:0 0 9px}h3{font-size:17px;margin:0 0 7px}.eyebrow{font-size:12px;font-weight:750;letter-spacing:1.4px;color:#087e80}.sub{color:#526b76;font-size:14px;margin:6px 0 12px}button,input,select{font:inherit}button,summary{cursor:pointer}button{min-height:42px;border-radius:10px;padding:8px 12px;border:1px solid #c9d8d2;background:#fffdf8;color:#173746;font-size:14px;font-weight:650;touch-action:manipulation}button:hover{background:#e4f1eb}button:disabled{opacity:.45;cursor:default}button.primary,button[aria-pressed=true]{background:#087f80;color:white;border-color:#087f80}button:focus-visible,svg:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9974cd;outline-offset:3px}.workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(290px,1fr);gap:16px;align-items:start}.panel{background:#fffef9;border:1px solid #dce4dd;border-radius:18px;overflow:hidden}.scene{background:#153848;color:#e1f3ed;position:relative}.scenehead{display:flex;justify-content:space-between;gap:10px;padding:16px 18px 0;align-items:center}.scenehead strong{font-size:17px}.scenehead span{font-size:12px;color:#bbd4db}.chamber{width:100%;height:auto;display:block;touch-action:none;cursor:grab;aspect-ratio:3/2}.chamber:active{cursor:grabbing}.edge{fill:none;stroke:#a3d5d4;stroke-width:1.15;opacity:.6}.grid3d{fill:none;stroke:#8bc6c8;stroke-width:.6;opacity:.25}.trailA{fill:none;stroke:#64dada;stroke-width:2;opacity:.3}.trailB{fill:none;stroke:#ffa575;stroke-width:2;opacity:.3}.scenehint{text-align:center;margin:0;padding:0 12px 15px;color:#c1d9dd;font-size:13px}.toolbar{display:flex;gap:7px;flex-wrap:wrap;padding:13px 15px 8px}.mini{font-size:13px;color:#526b76;margin:6px 16px 12px;min-height:20px}.ready{font-size:13px;color:#07665f;background:#e0f1e6;padding:10px 14px;margin:0;border-top:1px solid #c9dfd2}.staticstatus{font-size:13px;color:#795719;background:#fff3d8;padding:10px 14px;margin:0}.pad{padding:18px}.control+.control{border-top:1px solid #e2e8e1;margin-top:15px;padding-top:14px}.ctrlhead{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:16px;font-weight:650}.ctrlhead output{white-space:nowrap;color:#087f80;font-variant-numeric:tabular-nums;font-weight:750}input[type=range]{width:100%;height:26px;accent-color:#087f80;cursor:pointer;margin:9px 0 2px}.endpoints{display:flex;justify-content:space-between;font-size:12px;color:#526b76}.feedback{font-size:14px;line-height:1.45;margin:9px 0 0;padding:9px 11px;background:#edf5ef;border-left:3px solid #68a99e;border-radius:0 8px 8px 0}.concentrations{background:#edf5ef;padding:10px 14px;border-top:1px solid #d4e2d7;color:#1a655e;font-size:14px;font-weight:650}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.metric{background:#fffef9;padding:14px;border:1px solid #dce4dd;border-radius:14px}.metric:first-child{background:#e1eee6}.metric label{font-size:13px;color:#526b76;display:block}.metric strong{display:block;font-size:30px;line-height:1.3;font-variant-numeric:tabular-nums}.metric small{font-size:12px;color:#526b76}.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.plot{display:block;width:100%;height:265px;overflow:visible}.plot text{font-family:system-ui,sans-serif;font-size:12px;fill:#314e59}.plot .grid{fill:none;stroke:#dce5dc;stroke-width:.8}.plot .axis{fill:none;stroke:#78948f;stroke-width:1.1}.curveCurrent{fill:none;stroke:#087f80;stroke-width:3}.curveBase{fill:none;stroke:#9aaba4;stroke-width:2;stroke-dasharray:5 4}.tailFill{fill:#bb895e;opacity:.24}.eaBase{stroke:#cd643d;fill:none;stroke-width:1.6;stroke-dasharray:5 4}.eaCat{stroke:#7653af;fill:none;stroke-width:1.6;stroke-dasharray:5 4}.profileBase{fill:none;stroke:#cd643d;stroke-width:2.8}.profileCat{fill:none;stroke:#7653af;stroke-width:2.8}.order0{fill:none;stroke:#7662a0;stroke-width:1.6}.order1{fill:none;stroke:#087f80;stroke-width:1.6}.order2{fill:none;stroke:#c6653f;stroke-width:1.6}.orderActive{stroke-width:3.4}.selectedPoint{fill:#173746;stroke:white;stroke-width:1.5}.legend{display:flex;gap:7px 15px;flex-wrap:wrap;font-size:12px;color:#526b76;margin:5px 0 10px}.key:before{content:"";display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle;background:#9aaba4}.key.current:before{background:#087f80}.key.orange:before{background:#c6653f}.key.purple:before{background:#7662a0}.selects{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.selects label{font-size:14px;display:block}.selects select{min-height:42px;min-width:80px;border:1px solid #cbdad1;border-radius:8px;background:#fffef9;color:#173746;padding:6px}.law{font-size:18px;margin:12px 0;padding:9px 12px;background:#f0f4ee;border-radius:9px}.note{font-size:13px;color:#526b76;margin:9px 0}.details{padding:16px 18px;margin-top:16px}.details>summary{font-weight:700}.details p,.details li{font-size:14px}.formula{overflow-wrap:anywhere;background:#eef4ed;padding:12px 14px;border-radius:9px;margin:12px 0;font-size:15px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #e0e7df;white-space:nowrap}th{font-weight:650;color:#526b76}a{color:#087a83}.downloadrow{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}.warning{background:#fff3d4;border-left:3px solid #c7a04f;border-radius:0 9px 9px 0;padding:11px 13px}.sources li{margin:8px 0}#downloadStatus,#saveStatus{font-size:13px;color:#526b76}.footer{font-size:12px;color:#526b76;margin-top:14px}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f5f2eb;color:#173746;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.5}#kinetics-v2{max-width:1180px;margin:auto;padding:20px}h1{font-size:clamp(29px,4vw,42px);line-height:1.12;letter-spacing:-1px;margin:7px 0 12px}h2{font-size:20px;line-height:1.3;margin:0 0 9px}h3{font-size:17px;margin:0 0 7px}.eyebrow{font-size:12px;font-weight:750;letter-spacing:1.4px;color:#087e80}.sub{color:#526b76;font-size:14px;margin:6px 0 12px}button,input,select{font:inherit}button,summary{cursor:pointer}button{min-height:42px;border-radius:10px;padding:8px 12px;border:1px solid #c9d8d2;background:#fffdf8;color:#173746;font-size:14px;font-weight:650;touch-action:manipulation}button:hover{background:#e4f1eb}button:disabled{opacity:.45;cursor:default}button.primary,button[aria-pressed=true]{background:#087f80;color:white;border-color:#087f80}button:focus-visible,svg:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9974cd;outline-offset:3px}.workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(290px,1fr);gap:16px;align-items:start}.panel{background:#fffef9;border:1px solid #dce4dd;border-radius:18px;overflow:hidden}.scene{background:#153848;color:#e1f3ed;position:relative}.scenehead{display:flex;justify-content:space-between;gap:10px;padding:16px 18px 0;align-items:center}.scenehead strong{font-size:17px}.scenehead span{font-size:12px;color:#bbd4db}.chamber{width:100%;height:auto;display:block;touch-action:none;cursor:grab;aspect-ratio:3/2}.chamber:active{cursor:grabbing}.edge{fill:none;stroke:#a3d5d4;stroke-width:1.15;opacity:.6}.grid3d{fill:none;stroke:#8bc6c8;stroke-width:.6;opacity:.25}.trailA{fill:none;stroke:#64dada;stroke-width:2;opacity:.3}.trailB{fill:none;stroke:#ffa575;stroke-width:2;opacity:.3}.trailC{fill:none;stroke:#c19ae9;stroke-width:2;opacity:.35}.productLabel{font:700 13px system-ui,sans-serif;fill:#f1e2ff;pointer-events:none}.scenehead{flex-wrap:wrap}.scenehead span{font-variant-numeric:tabular-nums}.scenehint{text-align:center;margin:0;padding:0 12px 15px;color:#c1d9dd;font-size:13px}.toolbar{display:flex;gap:7px;flex-wrap:wrap;padding:13px 15px 8px}.mini{font-size:13px;color:#526b76;margin:6px 16px 12px;min-height:20px}.ready{font-size:13px;color:#07665f;background:#e0f1e6;padding:10px 14px;margin:0;border-top:1px solid #c9dfd2}.staticstatus{font-size:13px;color:#795719;background:#fff3d8;padding:10px 14px;margin:0}.pad{padding:18px}.control+.control{border-top:1px solid #e2e8e1;margin-top:15px;padding-top:14px}.ctrlhead{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:16px;font-weight:650}.ctrlhead output{white-space:nowrap;color:#087f80;font-variant-numeric:tabular-nums;font-weight:750}input[type=range]{width:100%;height:26px;accent-color:#087f80;cursor:pointer;margin:9px 0 2px}.endpoints{display:flex;justify-content:space-between;font-size:12px;color:#526b76}.feedback{font-size:14px;line-height:1.45;margin:9px 0 0;padding:9px 11px;background:#edf5ef;border-left:3px solid #68a99e;border-radius:0 8px 8px 0}.concentrations{background:#edf5ef;padding:10px 14px;border-top:1px solid #d4e2d7;color:#1a655e;font-size:14px;font-weight:650}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.metric{background:#fffef9;padding:14px;border:1px solid #dce4dd;border-radius:14px}.metric:first-child{background:#e1eee6}.metric label{font-size:13px;color:#526b76;display:block}.metric strong{display:block;font-size:30px;line-height:1.3;font-variant-numeric:tabular-nums}.metric small{font-size:12px;color:#526b76}.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.plot{display:block;width:100%;height:265px;overflow:visible}.plot text{font-family:system-ui,sans-serif;font-size:12px;fill:#314e59}.plot .grid{fill:none;stroke:#dce5dc;stroke-width:.8}.plot .axis{fill:none;stroke:#78948f;stroke-width:1.1}.curveCurrent{fill:none;stroke:#087f80;stroke-width:3}.curveBase{fill:none;stroke:#9aaba4;stroke-width:2;stroke-dasharray:5 4}.tailFill{fill:#bb895e;opacity:.24}.eaBase{stroke:#cd643d;fill:none;stroke-width:1.6;stroke-dasharray:5 4}.eaCat{stroke:#7653af;fill:none;stroke-width:1.6;stroke-dasharray:5 4}.profileBase{fill:none;stroke:#cd643d;stroke-width:2.8}.profileCat{fill:none;stroke:#7653af;stroke-width:2.8}.order0{fill:none;stroke:#7662a0;stroke-width:1.6}.order1{fill:none;stroke:#087f80;stroke-width:1.6}.order2{fill:none;stroke:#c6653f;stroke-width:1.6}.orderActive{stroke-width:3.4}.selectedPoint{fill:#173746;stroke:white;stroke-width:1.5}.legend{display:flex;gap:7px 15px;flex-wrap:wrap;font-size:12px;color:#526b76;margin:5px 0 10px}.key:before{content:"";display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle;background:#9aaba4}.key.current:before{background:#087f80}.key.orange:before{background:#c6653f}.key.purple:before{background:#7662a0}.selects{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.selects label{font-size:14px;display:block}.selects select{min-height:42px;min-width:80px;border:1px solid #cbdad1;border-radius:8px;background:#fffef9;color:#173746;padding:6px}.law{font-size:18px;margin:12px 0;padding:9px 12px;background:#f0f4ee;border-radius:9px}.note{font-size:13px;color:#526b76;margin:9px 0}.details{padding:16px 18px;margin-top:16px}.details>summary{font-weight:700}.details p,.details li{font-size:14px}.formula{overflow-wrap:anywhere;background:#eef4ed;padding:12px 14px;border-radius:9px;margin:12px 0;font-size:15px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #e0e7df;white-space:nowrap}th{font-weight:650;color:#526b76}a{color:#087a83}.downloadrow{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}.warning{background:#fff3d4;border-left:3px solid #c7a04f;border-radius:0 9px 9px 0;padding:11px 13px}.sources li{margin:8px 0}#downloadStatus,#saveStatus{font-size:13px;color:#526b76}.footer{font-size:12px;color:#526b76;margin-top:14px}
 @media(max-width:760px){#kinetics-v2{padding:13px}.workspace,.charts{grid-template-columns:1fr;gap:13px}.scenehead{padding:14px 14px 0}.scenehead strong{font-size:16px}.scenehead span{font-size:11px}.chamber{max-height:340px}.metrics{gap:7px}.metric{padding:10px}.metric strong{font-size:25px}.metric label{font-size:11px}.metric small{font-size:11px}.pad{padding:16px}.feedback{font-size:14px}.plot{height:265px}.scenehint{font-size:12px}.ctrlhead{font-size:16px}.details{padding:14px}.law{font-size:16px}.downloadrow{margin-top:14px}}
 </style></head>
 <body><main id="kinetics-v2">
 <header><div class="eyebrow">HKDSE · INTERNATIONAL A LEVEL</div><h1>Kinetics Collision Studio</h1><p class="sub">Explore temperature, gas pressure, concentration and catalysts, then investigate how a rate law changes the predictions.</p></header>
 <section class="workspace" aria-label="Interactive model">
 <div class="panel">
-<div class="scene"><div class="scenehead"><strong>A(g) + B(g) → products</strong><span id="sample">32 A + 32 B · V/V₀ = 1.00</span></div>
+<div class="scene"><div class="scenehead"><strong>A(g) + B(g) → C(g)</strong><span id="sample">A: 32 · B: 32 · C: 0 · V/V₀ = 1.00</span></div>
 <svg id="chamber" class="chamber" viewBox="0 0 600 400" tabindex="0" role="img" aria-label="3D gas chamber with 64 particles; drag or use arrow keys to rotate, pinch or use plus and minus to zoom">
-<defs><radialGradient id="sphereA" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#ddffff"/><stop offset=".35" stop-color="#6ce0df"/><stop offset="1" stop-color="#22878e"/></radialGradient><radialGradient id="sphereB" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#fff1ce"/><stop offset=".35" stop-color="#ffab7d"/><stop offset="1" stop-color="#b86544"/></radialGradient><radialGradient id="sphereGold" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#ffffe0"/><stop offset=".4" stop-color="#ffda75"/><stop offset="1" stop-color="#ca9024"/></radialGradient></defs>
+<defs><radialGradient id="sphereA" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#ddffff"/><stop offset=".35" stop-color="#6ce0df"/><stop offset="1" stop-color="#22878e"/></radialGradient><radialGradient id="sphereB" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#fff1ce"/><stop offset=".35" stop-color="#ffab7d"/><stop offset="1" stop-color="#b86544"/></radialGradient><radialGradient id="sphereGold" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#ffffe0"/><stop offset=".4" stop-color="#ffda75"/><stop offset="1" stop-color="#ca9024"/></radialGradient><radialGradient id="sphereC" cx="30%" cy="25%" r="75%"><stop offset="0" stop-color="#f5e8ff"/><stop offset=".35" stop-color="#b98de9"/><stop offset="1" stop-color="#7142a6"/></radialGradient></defs>
 <g id="boxLines"><path class="edge" d="M252.50,396.35L161.22,301.67"/><path class="edge" d="M252.50,396.35L246.20,103.32"/><path class="edge" d="M252.50,396.35L456.95,330.70"/><path class="edge" d="M161.22,301.67L148.79,95.68"/><path class="edge" d="M161.22,301.67L328.13,267.29"/><path class="edge" d="M246.20,103.32L148.79,95.68"/><path class="edge" d="M246.20,103.32L473.03,97.96"/><path class="edge" d="M148.79,95.68L330.23,93.05"/><path class="edge" d="M456.95,330.70L328.13,267.29"/><path class="edge" d="M456.95,330.70L473.03,97.96"/><path class="edge" d="M328.13,267.29L330.23,93.05"/><path class="edge" d="M473.03,97.96L330.23,93.05"/></g><g id="particleLayer"><circle data-i="0" cx="327.94" cy="238.18" r="4.14" fill="url(#sphereB)"/><circle data-i="1" cx="304.75" cy="265.37" r="4.15" fill="url(#sphereA)"/><circle data-i="2" cx="324.73" cy="144.86" r="4.28" fill="url(#sphereA)"/><circle data-i="3" cx="299.60" cy="174.29" r="4.32" fill="url(#sphereB)"/><circle data-i="4" cx="330.60" cy="147.68" r="4.38" fill="url(#sphereB)"/><circle data-i="5" cx="281.74" cy="219.94" r="4.39" fill="url(#sphereA)"/><circle data-i="6" cx="312.17" cy="127.59" r="4.48" fill="url(#sphereB)"/><circle data-i="7" cx="303.89" cy="234.06" r="4.53" fill="url(#sphereB)"/><circle data-i="8" cx="353.72" cy="260.73" r="4.53" fill="url(#sphereB)"/><circle data-i="9" cx="346.17" cy="119.47" r="4.54" fill="url(#sphereA)"/><circle data-i="10" cx="268.71" cy="266.08" r="4.62" fill="url(#sphereB)"/><circle data-i="11" cx="373.05" cy="288.27" r="4.64" fill="url(#sphereA)"/><circle data-i="12" cx="192.19" cy="278.63" r="4.65" fill="url(#sphereA)"/><circle data-i="13" cx="301.39" cy="204.36" r="4.74" fill="url(#sphereA)"/><circle data-i="14" cx="199.90" cy="218.19" r="4.78" fill="url(#sphereA)"/><circle data-i="15" cx="178.09" cy="250.47" r="4.84" fill="url(#sphereA)"/><circle data-i="16" cx="288.37" cy="141.03" r="4.85" fill="url(#sphereA)"/><circle data-i="17" cx="253.77" cy="196.49" r="4.85" fill="url(#sphereB)"/><circle data-i="18" cx="232.17" cy="162.07" r="4.88" fill="url(#sphereA)"/><circle data-i="19" cx="346.74" cy="248.05" r="4.90" fill="url(#sphereB)"/><circle data-i="20" cx="309.21" cy="179.63" r="4.90" fill="url(#sphereA)"/><circle data-i="21" cx="383.33" cy="211.15" r="4.94" fill="url(#sphereB)"/><circle data-i="22" cx="345.27" cy="254.34" r="4.94" fill="url(#sphereA)"/><circle data-i="23" cx="235.30" cy="273.13" r="4.98" fill="url(#sphereA)"/><circle data-i="24" cx="325.37" cy="215.49" r="4.99" fill="url(#sphereA)"/><circle data-i="25" cx="384.75" cy="120.69" r="5.01" fill="url(#sphereB)"/><circle data-i="26" cx="234.64" cy="306.49" r="5.05" fill="url(#sphereA)"/><circle data-i="27" cx="268.04" cy="139.70" r="5.06" fill="url(#sphereA)"/><circle data-i="28" cx="320.92" cy="137.05" r="5.07" fill="url(#sphereB)"/><circle data-i="29" cx="341.96" cy="292.65" r="5.08" fill="url(#sphereA)"/><circle data-i="30" cx="305.91" cy="125.75" r="5.10" fill="url(#sphereA)"/><circle data-i="31" cx="353.60" cy="190.54" r="5.11" fill="url(#sphereA)"/><circle data-i="32" cx="285.46" cy="265.46" r="5.11" fill="url(#sphereB)"/><circle data-i="33" cx="303.96" cy="308.52" r="5.14" fill="url(#sphereB)"/><circle data-i="34" cx="322.31" cy="226.85" r="5.15" fill="url(#sphereA)"/><circle data-i="35" cx="319.28" cy="134.31" r="5.25" fill="url(#sphereB)"/><circle data-i="36" cx="378.51" cy="244.33" r="5.27" fill="url(#sphereB)"/><circle data-i="37" cx="349.25" cy="135.98" r="5.30" fill="url(#sphereB)"/><circle data-i="38" cx="290.83" cy="140.12" r="5.31" fill="url(#sphereB)"/><circle data-i="39" cx="219.78" cy="197.68" r="5.33" fill="url(#sphereA)"/><circle data-i="40" cx="334.66" cy="153.88" r="5.33" fill="url(#sphereB)"/><circle data-i="41" cx="259.01" cy="220.60" r="5.33" fill="url(#sphereB)"/><circle data-i="42" cx="251.32" cy="113.06" r="5.47" fill="url(#sphereB)"/><circle data-i="43" cx="383.04" cy="109.50" r="5.49" fill="url(#sphereB)"/><circle data-i="44" cx="362.37" cy="207.05" r="5.50" fill="url(#sphereA)"/><circle data-i="45" cx="210.68" cy="214.12" r="5.57" fill="url(#sphereB)"/><circle data-i="46" cx="302.39" cy="335.17" r="5.63" fill="url(#sphereB)"/><circle data-i="47" cx="293.97" cy="256.74" r="5.66" fill="url(#sphereA)"/><circle data-i="48" cx="289.96" cy="166.88" r="5.69" fill="url(#sphereB)"/><circle data-i="49" cx="267.35" cy="326.80" r="5.69" fill="url(#sphereB)"/><circle data-i="50" cx="359.74" cy="313.33" r="5.71" fill="url(#sphereA)"/><circle data-i="51" cx="340.83" cy="118.86" r="5.82" fill="url(#sphereB)"/><circle data-i="52" cx="285.21" cy="178.50" r="5.82" fill="url(#sphereB)"/><circle data-i="53" cx="342.62" cy="323.84" r="5.85" fill="url(#sphereA)"/><circle data-i="54" cx="304.19" cy="146.69" r="5.87" fill="url(#sphereA)"/><circle data-i="55" cx="336.90" cy="210.56" r="5.93" fill="url(#sphereB)"/><circle data-i="56" cx="327.17" cy="231.45" r="5.97" fill="url(#sphereA)"/><circle data-i="57" cx="267.01" cy="299.11" r="6.05" fill="url(#sphereB)"/><circle data-i="58" cx="268.25" cy="305.70" r="6.10" fill="url(#sphereA)"/><circle data-i="59" cx="381.24" cy="133.38" r="6.15" fill="url(#sphereA)"/><circle data-i="60" cx="295.01" cy="250.15" r="6.15" fill="url(#sphereB)"/><circle data-i="61" cx="256.97" cy="125.00" r="6.16" fill="url(#sphereB)"/><circle data-i="62" cx="320.65" cy="262.10" r="6.27" fill="url(#sphereA)"/><circle data-i="63" cx="369.85" cy="115.80" r="6.28" fill="url(#sphereA)"/></g></svg>
 <p class="scenehint">Drag to rotate · pinch / scroll to zoom · tap a particle to follow</p></div>
-<div class="toolbar"><button id="play" class="primary">Pause</button><button id="step">Single step</button><button id="resetView">Reset view</button><button id="zoomIn" aria-label="Zoom in">＋</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="reset">Reset all</button></div>
-<p id="tracked" class="mini">Teal = A · coral = B · gold = above-barrier A–B encounter.</p>
-<p class="mini">Particles are reused after collisions: the scene illustrates initial conditions rather than product yield.</p>
+<div class="toolbar"><button id="play" class="primary">Pause</button><button id="step">Single step</button><button id="restart">Restart sample</button><button id="resetView">Reset view</button><button id="zoomIn" aria-label="Zoom in">＋</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="reset">Reset all</button></div>
+<p id="tracked" class="mini">Teal = A · coral = B · purple bonded pair = C · gold ring = formation event.</p>
+<p class="mini">A + B combine into a purple, two-sphere molecule C; changing a physical condition starts a fresh particle sample.</p>
 <p id="effectiveConcentrations" class="concentrations">[A] / [A]₀ = 1.00 · [B] / [B]₀ = 1.00</p>
 <p id="runtime" class="staticstatus" role="status">Static diagram visible; JavaScript is needed for live controls.</p>
 </div>
 <div class="panel pad">
-<h2>Change one condition</h2>
-<div class="control"><div class="ctrlhead"><label for="temperature">Temperature</label><output id="tempValue" for="temperature">298 K</output></div><input id="temperature" type="range" min="250" max="600" step="1" value="298" aria-describedby="tempFeedback"><div class="endpoints"><span>250 K</span><span>600 K</span></div><p id="tempFeedback" class="feedback" aria-live="polite">Heating increases molecular speed and the high-energy fraction without changing the activation energy.</p></div>
+<h2>Set the starting conditions</h2>
+<div class="control"><div class="ctrlhead"><label for="temperature">Temperature</label><output id="tempValue" for="temperature">298 K</output></div><input id="temperature" type="range" min="0" max="1000" step="1" value="298" aria-describedby="tempFeedback"><div class="endpoints"><span>0 K · limiting case</span><span>1000 K</span></div><p id="tempFeedback" class="feedback" aria-live="polite">Heating increases molecular speed and the high-energy fraction without changing the activation energy.</p></div>
 <div class="control"><div class="ctrlhead"><label for="compression">Pressure by compression</label><output id="compressionValue" for="compression">1.0×</output></div><input id="compression" type="range" min="1" max="4" step=".1" value="1" aria-describedby="compressionFeedback"><div class="endpoints"><span>1× · V₀</span><span>4× · V₀/4</span></div><p id="compressionFeedback" class="feedback" aria-live="polite">Compressing the gas at fixed temperature increases both concentrations without changing the speed distribution.</p></div>
 <div class="control"><div class="ctrlhead"><label for="concentrationA">Concentration of A</label><output id="concentrationAValue" for="concentrationA">1.00×</output></div><input id="concentrationA" type="range" min=".25" max="2" step=".25" value="1" aria-describedby="concentrationAFeedback"><div class="endpoints"><span id="concAEnds">0.25× to 2.00× baseline</span><span>Add / remove A</span></div><p id="concentrationAFeedback" class="feedback" aria-live="polite">Changing A adds or removes teal particles at fixed volume and temperature.</p></div>
 <div class="control"><div class="ctrlhead"><label for="concentrationB">Concentration of B</label><output id="concentrationBValue" for="concentrationB">1.00×</output></div><input id="concentrationB" type="range" min=".25" max="2" step=".25" value="1" aria-describedby="concentrationBFeedback"><div class="endpoints"><span id="concBEnds">0.25× to 2.00× baseline</span><span>Add / remove B</span></div><p id="concentrationBFeedback" class="feedback" aria-live="polite">Changing B adds or removes coral particles at fixed volume and temperature.</p></div>
@@ -29,9 +29,9 @@
 <div class="control"><div class="ctrlhead"><label for="speed">Playback speed</label><output id="speedValue" for="speed">1.00×</output></div><input id="speed" type="range" min=".25" max="2" step=".25" value="1" aria-describedby="speedFeedback"><p id="speedFeedback" class="feedback" aria-live="polite">Playback changes viewing time rather than the predicted chemical rate.</p></div>
 </div></section>
 <section class="metrics" aria-label="Predictions">
-<div class="metric"><label>Rate per unit volume</label><strong id="rate">1.00×</strong><small>Relative to this order model’s baseline</small></div>
+<div class="metric"><label>Initial rate per unit volume</label><strong id="rate">1.00×</strong><small>Relative to this order model’s baseline</small></div>
 <div class="metric"><label>Rate constant k/k₀</label><strong id="k">1.00×</strong><small>Temperature and catalyst only</small></div>
-<div class="metric"><label>Total pressure P/P₀</label><strong id="pressure">1.00×</strong><small>Includes amount, volume and T</small></div>
+<div class="metric"><label>Initial pressure P/P₀</label><strong id="pressure">1.00×</strong><small>Includes amount, volume and T</small></div>
 </section>
 <section class="charts">
 <div class="panel pad"><div class="eyebrow">ENERGY AND COLLISION THEORY</div><h2>Maxwell–Boltzmann distribution</h2>
@@ -56,17 +56,17 @@
 <p class="note">Save a baseline, change one condition, and save again; compare runs with the same reaction orders.</p><div class="toolbar"><button id="save" class="primary">Save result</button><button id="clear">Clear results</button></div><p id="saveStatus" role="status"></p><div class="tablewrap"><table><thead><tr><th>Run</th><th>T / K</th><th>[A]/[A]₀</th><th>[B]/[B]₀</th><th>m,n</th><th>Catalyst</th><th>r/r₀</th></tr></thead><tbody id="savedRows"></tbody></table></div>
 </details>
 <details class="panel details"><summary>Equations, sources and numerical assumptions</summary>
-<p>The generic reaction is hypothetical: A(g) + B(g) → products.</p>
+<p>The generic reaction is hypothetical: A(g) + B(g) → C(g); C is displayed as two joined purple spheres, one from each reactant.</p>
 <div class="formula">rate = k[A]<sup>m</sup>[B]<sup>n</sup><br>k = A<sub>Arr</sub> exp(−Eₐ/RT)<br>r/r₀ = exp[(1000/R)(12/T₀ − Eₐ/T)] (aC)<sup>m</sup>(bC)<sup>n</sup></div>
 <p>Here a and b are the amounts of A and B relative to their baseline amounts; C = V₀/V is the compression factor; T₀ = 298 K; Eₐ is in kJ mol⁻¹. A<sub>Arr</sub> is the Arrhenius pre-exponential factor, distinct from reactant A. The same A<sub>Arr</sub> is assumed with and without the catalyst to isolate the barrier effect; real pathways may have different prefactors and rate laws. The factor 1000 converts kJ to J.</p>
 <div class="formula">[A]/[A]₀ = aC; [B]/[B]₀ = bC<br>PV = nRT → P/P₀ = C [(a+b)/2] T/T₀<br>Mean speed ratio = √(T/T₀)<br>Mean translational energy per mole = 3RT/2</div>
 <p>Changing a concentration control adds or removes that reactant at fixed current volume and temperature; compression changes the volume at fixed temperature. Heating holds the current volume fixed, so total pressure also changes. P₀ is the total pressure at the baseline. Inert-gas addition at constant volume would not change [A] or [B].</p>
 <div class="formula">f(E) = (2/√π) √E (RT)<sup>−3/2</sup> exp(−E/RT)<br>Shaded fraction = ∫<sub>Eₐ</sub><sup>∞</sup> f(E) dE</div>
-<p>The energy distribution is derived from the Maxwell–Boltzmann speed distribution by E = Mv²/2. E and RT are both in kJ mol⁻¹ in the plot. The shaded individual-particle fraction is calculated numerically and is different from exp(−Eₐ/RT); it is not a measured rate. The graph’s 0–30 kJ mol⁻¹ horizontal range is a display window, while the calculation includes the higher-energy tail.</p>
+<p>The energy distribution is derived from the Maxwell–Boltzmann speed distribution by E = Mv²/2. E and RT are both in kJ mol⁻¹ in the plot. The shaded individual-particle fraction is calculated numerically and is different from exp(−Eₐ/RT); it is not a measured rate. The graph rescales over 0–1000 K; at 0 K it shows the classical limiting spike at E = 0 rather than evaluating a density that divides by temperature. The rate constant is set to its positive-barrier limit k = 0 there. Absolute zero is unattainable and a real gas would not remain an ideal gas over this whole range. Finite-temperature curves are classical ideal-gas illustrations; real reaction parameters and phase behaviour are [To be confirmed].</p>
 <div class="formula">Illustrative collision test:<br>E<sub>normal</sub> = RT₀ [(u<sub>A</sub> − u<sub>B</sub>) · n̂]² / 4000</div>
-<p>Velocity components u have dimensionless variance T/T₀; n̂ joins the centres of two equal-mass spheres. The expression above is relative translational energy along the line of centres, in kJ mol⁻¹, using reduced mass. An energetic A–B collision flashes gold when E<sub>normal</sub> ≥ Eₐ. Orientation is assumed favourable. Particles collide elastically and are reused, so no products, depletion, heat release, catalyst surface or detailed mechanism are simulated. The analytical rate-law predictions are independent of the flash counts; changing the selected orders does not simulate a new molecular mechanism.</p>
-<p class="warning"><strong>Author-selected teaching values:</strong> 298 K baseline; 250–600 K range; compression 1–4; reactant amounts 0.25–2× baseline; Eₐ = 12.0 kJ mol⁻¹ without catalyst and 7.5 kJ mol⁻¹ with catalyst; ΔH = −4.0 kJ mol⁻¹; illustrative orders 0, 1 and 2.<br><strong>Reaction-specific experimental values and valid operating ranges: [To be confirmed].</strong></p>
-<p>The baseline has 32 A and 32 B spheres; amount controls change these model counts. Sphere radius 0.046, box side 2, camera settings, integration steps, six saved rows and playback range 0.25–2× are author-selected display or numerical settings without a physical length or time scale. No absolute rate, pressure, concentration, molar mass or equilibrium yield is claimed. A catalyst leaves ΔH and the equilibrium constant unchanged at fixed temperature.</p>
+<p>Velocity components u have dimensionless variance T/T₀; n̂ joins the centres of two equal-mass spheres. The expression above is relative translational energy along the line of centres, in kJ mol⁻¹, using reduced mass. An energetic A–B collision produces C when E<sub>normal</sub> ≥ Eₐ, removing one A and one B and adding a two-sphere purple product; orientation is assumed favourable. Each reactant has model mass 1 and C has mass 2; C starts with the centre-of-mass velocity of its reactants. Other collisions use mass-dependent elastic impulses. Product internal motion, reaction heat release, reverse reaction, catalyst surface and detailed mechanism are not simulated; product rotation is a visual aid. The rate and pressure cards describe the starting conditions and remain independent of stochastic product counts; the chamber is a qualitative batch illustration with depletion, not a quantitative reaction-progress calculation. Physical-condition controls restart the sample; the order selectors change only the analytical rate law.</p>
+<p class="warning"><strong>Author-selected teaching values:</strong> 298 K baseline; 0–1000 K slider range (0 K is a limiting illustration); compression 1–4; reactant amounts 0.25–2× baseline; Eₐ = 12.0 kJ mol⁻¹ without catalyst and 7.5 kJ mol⁻¹ with catalyst; ΔH = −4.0 kJ mol⁻¹; illustrative orders 0, 1 and 2.<br><strong>Reaction-specific experimental values and valid operating ranges: [To be confirmed].</strong></p>
+<p>The baseline has 32 A and 32 B spheres; amount controls change these model counts. Reactant sphere radius 0.046, product atom separation 0.084, product collision-envelope radius 0.09, box side 2, camera settings, integration steps, six saved rows and playback range 0.25–2× are author-selected display or numerical settings without a physical length or time scale. No absolute rate, pressure, concentration, molar mass or equilibrium yield is claimed. A catalyst leaves ΔH and the equilibrium constant unchanged at fixed temperature.</p>
 <p>R = 8.31446261815324 J mol⁻¹ K⁻¹ (exact in SI), from NIST CODATA. The remaining dimensionless ratios are calculated from the equations above.</p>
 <ol class="sources">
 <li><a href="https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws" target="_blank" rel="noopener">OpenStax Chemistry 2e §12.3 — Rate Laws</a>: empirical orders and rate equations.</li>
@@ -85,9 +85,9 @@
 var root=document.getElementById('kinetics-v2');if(!root)return;
 var Core=(function kineticsCore() {
   const R=8.31446261815324,T0=298,E0=12,Ec=7.5;
-  function calc(s){const ea=s.cat?Ec:E0;const k=Math.exp(1000/R*(E0/T0-ea/s.t));return {k,rate:k*Math.pow(s.a*s.c,s.m)*Math.pow(s.b*s.c,s.n),pressure:s.c*(s.a+s.b)/2*s.t/T0,speed:Math.sqrt(s.t/T0),a:s.a*s.c,b:s.b*s.c,ea};}
-  function density(e,t){const rt=R*t/1000;return e>0?2/Math.sqrt(Math.PI)*Math.sqrt(e)/Math.pow(rt,1.5)*Math.exp(-e/rt):0;}
-  function tail(e,t){let v=0;const n=1200,h=(140-e)/n;for(let i=0;i<=n;i++)v+=(i===0||i===n?1:i%2?4:2)*density(e+i*h,t);return v*h/3;}
+  function calc(s){const ea=s.cat?Ec:E0;const k=s.t<=0?0:Math.exp(1000/R*(E0/T0-ea/s.t));return {k,rate:k*Math.pow(s.a*s.c,s.m)*Math.pow(s.b*s.c,s.n),pressure:s.c*(s.a+s.b)/2*s.t/T0,speed:Math.sqrt(s.t/T0),a:s.a*s.c,b:s.b*s.c,ea};}
+  function density(e,t){if(t<=0)return 0;const rt=R*t/1000;return e>0?2/Math.sqrt(Math.PI)*Math.sqrt(e)/Math.pow(rt,1.5)*Math.exp(-e/rt):0;}
+  function tail(e,t){if(t<=0)return e<=0?1:0;let v=0;const n=1200,h=(140-e)/n;for(let i=0;i<=n;i++)v+=(i===0||i===n?1:i%2?4:2)*density(e+i*h,t);return v*h/3;}
   return {R,T0,E0,Ec,calc,density,tail};
 })();
 var R=Core.R,T0=Core.T0,calc=Core.calc,density=Core.density,tail=Core.tail;
@@ -102,24 +102,60 @@ function initialise(){
  particles=[];sparks=[];follow=-1;var counts=[Math.round(32*s.a),Math.round(32*s.b)],half=h()-.046;
  for(var kind=0;kind<2;kind++)for(var j=0;j<counts[kind];j++){var p;
   for(var tries=0;tries<1000;tries++){p={x:(rnd()*2-1)*half,y:(rnd()*2-1)*half,z:(rnd()*2-1)*half,vx:gauss(),vy:gauss(),vz:gauss(),kind:kind,flash:0};if(!particles.some(function(q){return Math.pow(p.x-q.x,2)+Math.pow(p.y-q.y,2)+Math.pow(p.z-q.z,2)<.009;}))break;}
-  particles.push(p);
+  p.radius=.046;p.mass=1;particles.push(p);
  }
  var keys=['vx','vy','vz'];keys.forEach(function(k){var avg=particles.reduce(function(v,p){return v+p[k];},0)/particles.length;particles.forEach(function(p){p[k]-=avg;});});
  var ms=particles.reduce(function(v,p){return v+p.vx*p.vx+p.vy*p.vy+p.vz*p.vz;},0)/particles.length,f=Math.sqrt(3*(s.t/T0)/ms);
  particles.forEach(function(p){p.vx*=f;p.vy*=f;p.vz*=f;});
 }
+function sampleCounts(){
+ return particles.reduce(function(n,p){n[p.kind]++;return n;},[0,0,0]);
+}
+function showSample(){
+ var counts=sampleCounts();
+ el('sample').textContent='A: '+counts[0]+' · B: '+counts[1]+' · C: '+counts[2]+' · V/V₀ = '+(1/s.c).toFixed(2);
+ svg.setAttribute('aria-label','Rotatable 3D gas chamber: '+counts[0]+' A, '+counts[1]+' B and '+counts[2]+' purple combined C molecules at '+s.t+' kelvin.');
+}
 function physic(dt){
- var half=h()-.046,move=.46*dt;
- particles.forEach(function(p){p.x+=p.vx*move;p.y+=p.vy*move;p.z+=p.vz*move;p.flash=Math.max(0,p.flash-dt);
- [['x','vx'],['y','vy'],['z','vz']].forEach(function(k){if(p[k[0]]>half){p[k[0]]=2*half-p[k[0]];p[k[1]]=-Math.abs(p[k[1]]);}if(p[k[0]]< -half){p[k[0]]=-2*half-p[k[0]];p[k[1]]=Math.abs(p[k[1]]);}});
+ var move=.46*dt,created=[];
+ particles.forEach(function(p){
+  var half=h()-p.radius;
+  p.x+=p.vx*move;p.y+=p.vy*move;p.z+=p.vz*move;p.flash=Math.max(0,p.flash-dt);
+  if(p.kind===2)p.angle+=p.spin*dt*Math.sqrt(s.t/T0);
+  [['x','vx'],['y','vy'],['z','vz']].forEach(function(k){
+   if(p[k[0]]>half){p[k[0]]=2*half-p[k[0]];p[k[1]]=-Math.abs(p[k[1]]);}
+   if(p[k[0]]< -half){p[k[0]]=-2*half-p[k[0]];p[k[1]]=Math.abs(p[k[1]]);}
+  });
  });
- for(var i=0;i<particles.length;i++)for(var j=i+1;j<particles.length;j++){var a=particles[i],b=particles[j],dx=b.x-a.x,dy=b.y-a.y,dz=b.z-a.z,d2=dx*dx+dy*dy+dz*dz;
- if(d2>=.092*.092||d2<1e-14)continue;var d=Math.sqrt(d2),nx=dx/d,ny=dy/d,nz=dz/d,vn=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny+(a.vz-b.vz)*nz,shift=(.092-d)*.501;
- a.x-=nx*shift;a.y-=ny*shift;a.z-=nz*shift;b.x+=nx*shift;b.y+=ny*shift;b.z+=nz*shift;if(vn<=0)continue;
- var energy=R*T0*.25*vn*vn/1000;
- if(a.kind!==b.kind&&energy>=(s.cat?7.5:12)){a.flash=b.flash=.36;if(sparks.length<24)sparks.push({x:(a.x+b.x)/2,y:(a.y+b.y)/2,z:(a.z+b.z)/2,life:.36});}
- a.vx-=vn*nx;a.vy-=vn*ny;a.vz-=vn*nz;b.vx+=vn*nx;b.vy+=vn*ny;b.vz+=vn*nz;
+ for(var i=0;i<particles.length;i++){
+  var a=particles[i];if(a.dead)continue;
+  for(var j=i+1;j<particles.length;j++){
+   if(a.dead)break;var b=particles[j];if(b.dead)continue;
+   var dx=b.x-a.x,dy=b.y-a.y,dz=b.z-a.z,d2=dx*dx+dy*dy+dz*dz,contact=a.radius+b.radius;
+   if(d2>=contact*contact||d2<1e-14)continue;
+   var d=Math.sqrt(d2),nx=dx/d,ny=dy/d,nz=dz/d;
+   var vn=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny+(a.vz-b.vz)*nz;
+   var overlap=(contact-d)*1.001,ma=a.mass,mb=b.mass;
+   a.x-=nx*overlap*mb/(ma+mb);a.y-=ny*overlap*mb/(ma+mb);a.z-=nz*overlap*mb/(ma+mb);
+   b.x+=nx*overlap*ma/(ma+mb);b.y+=ny*overlap*ma/(ma+mb);b.z+=nz*overlap*ma/(ma+mb);
+   if(vn<=0)continue;
+   var energy=R*T0*.25*vn*vn/1000;
+   if(a.kind+b.kind===1&&energy>=(s.cat?7.5:12)){
+    var c={x:(a.x+b.x)/2,y:(a.y+b.y)/2,z:(a.z+b.z)/2,
+     vx:(a.vx+b.vx)/2,vy:(a.vy+b.vy)/2,vz:(a.vz+b.vz)/2,
+     kind:2,mass:2,radius:.09,flash:0,angle:Math.atan2(ny,nx),tilt:Math.asin(Math.max(-1,Math.min(1,nz))),spin:(rnd()-.5)*1.5};
+    var limit=h()-c.radius;
+    ['x','y','z'].forEach(function(k){c[k]=Math.max(-limit,Math.min(limit,c[k]));});
+    a.dead=b.dead=true;created.push(c);
+    if(sparks.length<24)sparks.push({x:c.x,y:c.y,z:c.z,life:.36});
+   }else{
+    var impulse=2*vn/(1/ma+1/mb);
+    a.vx-=impulse/ma*nx;a.vy-=impulse/ma*ny;a.vz-=impulse/ma*nz;
+    b.vx+=impulse/mb*nx;b.vy+=impulse/mb*ny;b.vz+=impulse/mb*nz;
+   }
+  }
  }
+ if(created.length){particles=particles.filter(function(p){return !p.dead;}).concat(created);follow=-1;}
  sparks.forEach(function(p){p.life-=dt;});sparks=sparks.filter(function(p){return p.life>0;});
 }
 function project(x,y,z){var cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch),xx=x*cy-z*sy,zz=x*sy+z*cy,yy=y*cp-zz*sp,zr=y*sp+zz*cp,f=5/(5+zr),scale=112*zoom;
@@ -134,15 +170,26 @@ function render(){
  for(var t=-1;t<=1;t+=.25){out+=line(project(-half,-half,t*half),project(half,-half,t*half),'grid3d');out+=line(project(t*half,-half,-half),project(t*half,-half,half),'grid3d');}
  el('boxLines').innerHTML=out;
  var ps=particles.map(function(p,i){var a=project(p.x,p.y,p.z);a.p=p;a.i=i;return a;}).sort(function(a,b){return b.z-a.z;});out='';
- ps.forEach(function(a){var p=a.p,r=Math.max(2.5,.046*a.scale),trail=project(p.x-p.vx*.045,p.y-p.vy*.045,p.z-p.vz*.045);
- out+=line(trail,a,p.kind?'trailB':'trailA');
- out+='<circle data-i="'+a.i+'" cx="'+a.x.toFixed(2)+'" cy="'+a.y.toFixed(2)+'" r="'+r.toFixed(2)+'" fill="url(#'+(p.flash?'sphereGold':p.kind?'sphereB':'sphereA')+')"/>';
- if(a.i===follow)out+='<circle cx="'+a.x.toFixed(2)+'" cy="'+a.y.toFixed(2)+'" r="'+(r+5).toFixed(2)+'" fill="none" stroke="white" stroke-width="1.5"/>';
+ ps.forEach(function(a){
+  var p=a.p,r=Math.max(2.5,.046*a.scale),trail=project(p.x-p.vx*.045,p.y-p.vy*.045,p.z-p.vz*.045);
+  out+=line(trail,a,p.kind===2?'trailC':p.kind?'trailB':'trailA');
+  if(p.kind===2){
+   var ax=Math.cos(p.angle)*Math.cos(p.tilt)*.042,ay=Math.sin(p.angle)*Math.cos(p.tilt)*.042,az=Math.sin(p.tilt)*.042;
+   var ends=[project(p.x-ax,p.y-ay,p.z-az),project(p.x+ax,p.y+ay,p.z+az)].sort(function(x,y){return y.z-x.z;});
+   out+='<g class="product-c" data-product="C" data-i="'+a.i+'" role="img" aria-label="Product C: two combined purple spheres">';
+   out+='<path data-i="'+a.i+'" d="M'+ends[0].x+','+ends[0].y+'L'+ends[1].x+','+ends[1].y+'" stroke="#a675d4" stroke-width="'+(.045*a.scale)+'" stroke-linecap="round"/>';
+   ends.forEach(function(atom){out+='<circle class="product-atom" data-i="'+a.i+'" cx="'+atom.x+'" cy="'+atom.y+'" r="'+Math.max(2.5,.046*atom.scale)+'" fill="url(#sphereC)"/>';});
+   out+='<text class="productLabel" x="'+a.x+'" y="'+(a.y-r-7)+'" text-anchor="middle">C</text></g>';
+  }else{
+   out+='<circle data-i="'+a.i+'" cx="'+a.x.toFixed(2)+'" cy="'+a.y.toFixed(2)+'" r="'+r.toFixed(2)+'" fill="url(#'+(p.kind?'sphereB':'sphereA')+')"/>';
+  }
+  if(a.i===follow)out+='<circle cx="'+a.x+'" cy="'+a.y+'" r="'+(p.radius*a.scale+5)+'" fill="none" stroke="white" stroke-width="1.5"/>';
  });
  sparks.forEach(function(p){var a=project(p.x,p.y,p.z);out+='<circle cx="'+a.x+'" cy="'+a.y+'" r="'+((.06+.16*(1-p.life/.36))*a.scale)+'" fill="none" stroke="#ffd36f" stroke-width="1.5" opacity="'+p.life/.36+'"/>';});
  el('particleLayer').innerHTML=out;
- if(follow>=0&&particles[follow]){var p=particles[follow],e=.5*R*T0*(p.vx*p.vx+p.vy*p.vy+p.vz*p.vz)/1000;el('tracked').textContent='Following '+(p.kind?'B':'A')+' · translational energy '+e.toFixed(2)+' kJ mol⁻¹.';}
- else el('tracked').textContent='Teal = A · coral = B · gold = above-barrier A–B encounter.';
+ showSample();
+ if(follow>=0&&particles[follow]){var p=particles[follow],e=.5*p.mass*R*T0*(p.vx*p.vx+p.vy*p.vy+p.vz*p.vz)/1000;el('tracked').textContent='Following '+(['A','B','C'][p.kind])+' · translational energy '+e.toFixed(2)+' kJ mol⁻¹.';}
+ else el('tracked').textContent='Teal = A · coral = B · purple bonded pair = C · gold ring = formation event.';
 }
 function grid(w,ht,xticks,yticks,X,Y,xlabel,ylabel){var out='',l=48,r=w-16,top=34,b=ht-49;
  yticks.forEach(function(v){out+='<path class="grid" d="M'+l+','+Y(v)+'H'+r+'"/><text x="'+(l-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'</text>';});
@@ -155,23 +202,43 @@ function drawEnergy(){
  var target=el('energyGraph'),w=plotWidth(target),ht=265,l=48,r=w-16,top=34,b=ht-49,q=calc(s),X,Y,out='',points=[],i;
  target.setAttribute('viewBox','0 0 '+w+' '+ht);
  if(mode==='mb'){
- X=function(e){return l+e/30*(r-l);};Y=function(v){return b-v/.25*(b-top);};
- out=grid(w,ht,[0,10,20,30],[0,.1,.2],X,Y,'Kinetic energy / kJ mol⁻¹','Probability density / (kJ mol⁻¹)⁻¹');
- points=[[X(q.ea),Y(0)]];for(i=0;i<=180;i++){var e=q.ea+(30-q.ea)*i/180;points.push([X(e),Y(density(e,s.t))]);}points.push([X(30),Y(0)]);
- out+='<path class="tailFill" d="'+path(points)+'Z"/>';
- [298,s.t].forEach(function(t,j){points=[];for(var i=0;i<=220;i++){var e=30*i/220;points.push([X(e),Y(density(e,t))]);}out+='<path class="'+(j?'curveCurrent':'curveBase')+'" d="'+path(points)+'"/>';});
+ var xmax=30*Math.ceil(Math.max(30,10*R*Math.max(s.t,T0)/1000)/30);
+ var peak=Math.max(density(R*T0/2000,T0),s.t>0?density(R*s.t/2000,s.t):0);
+ var rawStep=peak*1.2/3,power=Math.pow(10,Math.floor(Math.log(rawStep)/Math.LN10));
+ var choices=[1,2,2.5,5,10],step=power*10;
+ for(var choice=0;choice<choices.length;choice++)if(choices[choice]*power>=rawStep){step=choices[choice]*power;break;}
+ var ymax=step*3;
+ X=function(e){return l+e/xmax*(r-l);};Y=function(v){return b-v/ymax*(b-top);};
+ out=grid(w,ht,[0,xmax/3,2*xmax/3,xmax],[0,+step.toPrecision(3),+(2*step).toPrecision(3),+ymax.toPrecision(3)],X,Y,'Kinetic energy / kJ mol⁻¹','Probability density / (kJ mol⁻¹)⁻¹');
+ if(s.t>0){
+  points=[[X(q.ea),Y(0)]];
+  for(i=0;i<=220;i++){var e=q.ea+(xmax-q.ea)*i/220;points.push([X(e),Y(density(e,s.t))]);}
+  points.push([X(xmax),Y(0)]);out+='<path class="tailFill" d="'+path(points)+'Z"/>';
+ }
+ [298,s.t].forEach(function(t,j){
+  if(t<=0)return;
+  var energies=[R*t/2000];
+  for(var i=0;i<=240;i++){energies.push(xmax*i/240);energies.push(Math.min(xmax,12*R*t/1000)*i/240);}
+  energies.sort(function(a,b){return a-b;});
+  points=energies.map(function(e){return [X(e),Y(density(e,t))];});
+  out+='<path class="'+(j?'curveCurrent':'curveBase')+'" d="'+path(points)+'"/>';
+ });
+ if(s.t===0){
+  out+='<path class="curveCurrent zeroKelvinLimit" d="M'+(l+2)+','+b+'V'+(top+7)+'m-4,7l4,-7l4,7"/>';
+  out+='<text x="'+(l+12)+'" y="'+(top+17)+'">0 K limit</text><text x="'+(l+12)+'" y="'+(top+34)+'">E = 0</text>';
+ }
  out+='<path class="eaBase" d="M'+X(12)+','+top+'V'+b+'"/>';
  if(s.cat)out+='<path class="eaCat" d="M'+X(7.5)+','+top+'V'+b+'"/>';
  out+='<text x="'+(X(q.ea)+5)+'" y="'+(top+14)+'">Eₐ</text>';
- el('energySummary').textContent=(100*tail(q.ea,s.t)).toFixed(1)+'% above '+q.ea.toFixed(1)+' kJ mol⁻¹; this individual-particle fraction is not the reaction rate or the Arrhenius factor.';
- el('energyLegend').innerHTML='<span class="key current">Current '+s.t+' K</span><span class="key baseline">298 K baseline</span><span class="key orange">Eₐ = 12.0</span>'+(s.cat?'<span class="key purple">Eₐ = 7.5</span>':'');
- target.setAttribute('aria-label','Maxwell–Boltzmann energy distribution at '+s.t+' kelvin; '+(tail(q.ea,s.t)*100).toFixed(1)+' percent above the selected barrier.');
+ el('energySummary').textContent=s.t===0?'0 K is a limiting illustration: all translational energy is at E = 0, so there is no finite Maxwell–Boltzmann density curve and no particles above the barrier.':(100*tail(q.ea,s.t)).toFixed(1)+'% above '+q.ea.toFixed(1)+' kJ mol⁻¹; this individual-particle fraction is not the reaction rate or the Arrhenius factor.';
+ el('energyLegend').innerHTML='<span class="key current">Current '+s.t+' K'+(s.t===0?' limit':'')+'</span><span class="key baseline">298 K baseline</span><span class="key orange">Eₐ = 12.0</span>'+(s.cat?'<span class="key purple">Eₐ = 7.5</span>':'');
+ target.setAttribute('aria-label',s.t===0?'0 kelvin limiting illustration: a spike at zero energy, zero fraction above the barrier, and a 298 kelvin reference curve.':'Maxwell–Boltzmann energy distribution at '+s.t+' kelvin; '+(tail(q.ea,s.t)*100).toFixed(1)+' percent above the selected barrier.');
  }else{
  X=function(x){return l+x*(r-l);};Y=function(e){return b-(e+6)/21*(b-top);};
  out=grid(w,ht,[],[-4,0,4,8,12],X,Y,'Reaction progress','Energy / kJ mol⁻¹');
  [12,7.5].forEach(function(ea,j){points=[];for(var i=0;i<=140;i++){var x=i/140,e;if(x<.17)e=0;else if(x<.53)e=ea*Math.pow(Math.sin((x-.17)/.36*Math.PI/2),2);else if(x<.85)e=ea-(ea+4)*Math.pow(Math.sin((x-.53)/.32*Math.PI/2),2);else e=-4;points.push([X(x),Y(e)]);}
  out+='<path class="'+(j?'profileCat':'profileBase')+'" d="'+path(points)+'"/><text x="'+X(j?.64:.34)+'" y="'+Y(j?8.5:13)+'">'+ea.toFixed(1)+'</text>';});
- out+='<text x="'+X(.01)+'" y="'+(Y(0)-11)+'">A + B</text><text x="'+X(.76)+'" y="'+(Y(-4)-12)+'">Products</text>';
+ out+='<text x="'+X(.01)+'" y="'+(Y(0)-11)+'">A + B</text><text x="'+X(.76)+'" y="'+(Y(-4)-12)+'">C</text>';
  el('energySummary').textContent='The catalyst lowers Eₐ from 12.0 to 7.5 kJ mol⁻¹; ΔH remains −4.0 kJ mol⁻¹ (chosen teaching values).';
  el('energyLegend').innerHTML='<span class="key orange">Uncatalysed</span><span class="key purple">Catalysed</span>';
  target.setAttribute('aria-label','Schematic exothermic energy profile; barriers 12 and 7.5, enthalpy change minus 4 kilojoules per mole.');
@@ -194,28 +261,29 @@ function update(){
  el('tempValue').textContent=s.t+' K';el('compressionValue').textContent=s.c.toFixed(1)+'×';
  ['A','B'].forEach(function(k){var v=k==='A'?s.a:s.b,input=el('concentration'+k);input.min=.25*s.c;input.max=2*s.c;input.step=.25*s.c;input.value=v*s.c;el('concentration'+k+'Value').textContent=(v*s.c).toFixed(2)+'×';el('conc'+k+'Ends').textContent=(.25*s.c).toFixed(2)+'× to '+(2*s.c).toFixed(2)+'× baseline';});
  el('catalyst').setAttribute('aria-pressed',String(s.cat));el('catalyst').textContent=s.cat?'Catalyst ON':'Catalyst OFF';
- el('tempFeedback').textContent='At '+s.t+' K, mean molecular speed is '+q.speed.toFixed(2)+'× its 298 K value; heating increases the fraction of energetic particles without lowering Eₐ.';
+ el('tempFeedback').textContent=s.t===0?'At the 0 K limiting setting, translational motion and the positive-barrier Arrhenius rate are zero; a real gas at 0 K is outside this model.':'At '+s.t+' K, mean molecular speed is '+q.speed.toFixed(2)+'× its 298 K value; heating increases the energetic fraction without lowering Eₐ.';
  el('compressionFeedback').textContent=s.c.toFixed(1)+'× compression reduces the volume to '+(100/s.c).toFixed(0)+'% and multiplies both reactant concentrations by '+s.c.toFixed(1)+' without changing molecular speeds at fixed temperature.';
  el('concentrationAFeedback').textContent='Adding A at fixed volume gives [A] = '+q.a.toFixed(2)+'× baseline, raising the frequency of A–B encounters while the predicted rate follows order '+s.m+' in A.';
  el('concentrationBFeedback').textContent='Adding B at fixed volume gives [B] = '+q.b.toFixed(2)+'× baseline, raising the frequency of A–B encounters while the predicted rate follows order '+s.n+' in B.';
  el('catFeedback').textContent=s.cat?'The catalyst provides a 7.5 rather than 12.0 kJ mol⁻¹ pathway, without changing molecular speeds, the energy distribution or ΔH.':'Without a catalyst the barrier is 12.0 kJ mol⁻¹, while molecular speeds still depend only on temperature.';
  el('speedValue').textContent=speed.toFixed(2)+'×';el('speedFeedback').textContent='Playback is '+speed.toFixed(2)+'× normal; this changes viewing time rather than the predicted chemical rate.';
- el('rate').textContent=num(q.rate)+'×';el('k').textContent=num(q.k)+'×';el('pressure').textContent=q.pressure.toFixed(2)+'×';el('effectiveConcentrations').textContent='[A] / [A]₀ = '+q.a.toFixed(2)+'   ·   [B] / [B]₀ = '+q.b.toFixed(2);
- el('sample').textContent=na+' A + '+nb+' B · V/V₀ = '+(1/s.c).toFixed(2);
+ el('rate').textContent=num(q.rate)+'×';el('k').textContent=num(q.k)+'×';el('pressure').textContent=q.pressure.toFixed(2)+'×';el('effectiveConcentrations').textContent='Starting [A] / [A]₀ = '+q.a.toFixed(2)+'   ·   [B] / [B]₀ = '+q.b.toFixed(2);
+ showSample();
  el('law').innerHTML='rate = k[A]<sup>'+s.m+'</sup>[B]<sup>'+s.n+'</sup> · overall order '+(s.m+s.n);
  el('play').textContent=running?'Pause':'Play';el('step').disabled=running;
- var actual=(particles||[]).length;if(actual)svg.setAttribute('aria-label','Rotatable 3D gas chamber with '+actual+' particles at '+s.t+' kelvin and '+s.c+' times compression.');
+ showSample();
  drawEnergy();drawOrders();
 }
-el('temperature').addEventListener('input',function(){var old=s.t;s.t=+this.value;var f=Math.sqrt(s.t/old);particles.forEach(function(p){p.vx*=f;p.vy*=f;p.vz*=f;p.flash=0;});sparks=[];update();render();});
-el('compression').addEventListener('input',function(){var old=h()-.046;s.c=+this.value;var f=(h()-.046)/old;particles.forEach(function(p){p.x*=f;p.y*=f;p.z*=f;p.flash=0;});sparks=[];update();render();});
+el('temperature').addEventListener('input',function(){s.t=+this.value;initialise();update();render();});
+el('compression').addEventListener('input',function(){s.c=+this.value;initialise();update();render();});
 ['A','B'].forEach(function(k){el('concentration'+k).addEventListener('input',function(){s[k==='A'?'a':'b']=+this.value/s.c;initialise();update();render();});});
-el('catalyst').addEventListener('click',function(){s.cat=!s.cat;sparks=[];particles.forEach(function(p){p.flash=0;});update();render();});
+el('catalyst').addEventListener('click',function(){s.cat=!s.cat;initialise();update();render();});
 ['m','n'].forEach(function(k){el('order'+k.toUpperCase()).addEventListener('change',function(){s[k]=+this.value;update();});});
 el('testFactor').addEventListener('input',drawOrders);
 el('speed').addEventListener('input',function(){speed=+this.value;update();});
 el('play').addEventListener('click',function(){running=!running;stamp=0;update();});
 el('step').addEventListener('click',function(){if(!running){for(var i=0;i<24;i++)physic(1/240);render();}});
+el('restart').addEventListener('click',function(){initialise();update();render();});
 el('resetView').addEventListener('click',function(){yaw=.55;pitch=-.23;zoom=1;follow=-1;render();});
 el('zoomIn').addEventListener('click',function(){zoom=Math.min(1.8,zoom*1.12);render();});
 el('zoomOut').addEventListener('click',function(){zoom=Math.max(.65,zoom/1.12);render();});
